@@ -83,29 +83,3 @@ Before running the project, ensure you have the following installed:
 
 🎥 Watch the full project demo here on LinkedIn:  
 ![Demo Video](Demo.mp4)
-
----
-
-## 🔮 Future Improvements
-
-- Upgrade UI from Swing to JavaFX or a Web-based frontend
-- Add charts for performance and attendance tracking
-- Improve the messaging system UI and add real-time alerts
-- Deploy database on cloud (AWS RDS, Firebase, etc.)
-- Add login authentication enhancements (e.g., hashed passwords)
-
----
-
-## 🙋‍♀️ Author
-
-**Donthireddy Saivarshini**  
-Dept. of CSE-IoT, Malla Reddy Engineering College for Women  
-📧 dsaivarshini30@gmail.com  
-🌐 [LinkedIn](https://www.linkedin.com/in/donthireddysaivarshini)
-
----
-
-## 📄 License
-
-This project is available for educational and learning purposes.  
-Feel free to use, modify, or share it — a small credit would be appreciated! 😊
